@@ -1,0 +1,450 @@
+{
+  "patch": "19.1",
+  "updated": "2026-12-02",
+  "note": "Base inicial de la versión 1.1, publicada para probar la sincronización. Datos preliminares del PBE y del lanzamiento; no son estadísticas live verificadas. Posicionamientos orientativos.",
+  "comps": [
+    {
+      "name": "Ahri Coreografía",
+      "style": "Fast 8 · AP",
+      "tier": "S",
+      "carry": "Ahri",
+      "tank": "Garen / Leona",
+      "items": [
+        "Guantelete enjoyado",
+        "Shojin",
+        "Mangual del guerrero"
+      ],
+      "tankItems": [
+        "Armadura pétrea",
+        "Warmog",
+        "Sterak (Garen)"
+      ],
+      "opener": [
+        "Lillia",
+        "Neeko",
+        "Gragas",
+        "Ekko"
+      ],
+      "board": [
+        "Ahri",
+        "Garen",
+        "Leona",
+        "Mel",
+        "Galio",
+        "K’Sante",
+        "Swain",
+        "Viego",
+        "Smeech"
+      ],
+      "carousel": [
+        "Vara",
+        "Lágrima",
+        "Guantes",
+        "Espada"
+      ],
+      "plan": [
+        "2-1 · nivel 4",
+        "2-5 · nivel 5",
+        "3-2 · nivel 6",
+        "4-1 · nivel 7",
+        "4-2 / 4-5 · nivel 8; buscar carry y tanque 2★",
+        "Nivel 9 solo con mesa estable y economía"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429015",
+      "rows": [
+        [
+          null,
+          "K’Sante",
+          "Garen",
+          "Leona",
+          "Galio",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "Swain",
+          null,
+          "Viego",
+          "Smeech",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Ahri",
+          null,
+          null,
+          null,
+          "Mel",
+          null,
+          null
+        ]
+      ],
+      "notes": "Apertura de TFT Flow. Tablero de referencia de 9 unidades (Smeech como extensión); ubicar Coreografía de daño detrás y tanques delante. Requisitos de desbloqueo: verificar en el juego.",
+      "top4": null
+    },
+    {
+      "name": "Vayne Rock",
+      "style": "Fast 8 · AD",
+      "tier": "S",
+      "carry": "Vayne",
+      "tank": "Yorick",
+      "items": [
+        "Guinsoo",
+        "Furia del Kraken",
+        "Último suspiro"
+      ],
+      "tankItems": [
+        "Armadura pétrea",
+        "Apariencia espiritual",
+        "Capa de fuego solar"
+      ],
+      "opener": [
+        "Gnar",
+        "Camille",
+        "Olaf",
+        "Varus"
+      ],
+      "board": [
+        "Vayne",
+        "Yorick",
+        "Locke",
+        "Pyke",
+        "Camille",
+        "Gnar",
+        "Olaf",
+        "Swain",
+        "Varus"
+      ],
+      "carousel": [
+        "Arco",
+        "Vara",
+        "Guantes",
+        "Espada"
+      ],
+      "plan": [
+        "2-1 · nivel 4",
+        "2-5 · nivel 5",
+        "3-2 · nivel 6",
+        "4-1 · nivel 7",
+        "4-2 / 4-5 · nivel 8; buscar carry y tanque 2★",
+        "Nivel 9 solo con mesa estable y economía"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429006",
+      "rows": [
+        [
+          null,
+          "Gnar",
+          "Yorick",
+          "Swain",
+          "Olaf",
+          null,
+          null
+        ],
+        [
+          null,
+          "Camille",
+          null,
+          "Locke",
+          null,
+          "Pyke",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "Varus",
+          null,
+          null,
+          null,
+          null,
+          "Vayne"
+        ]
+      ],
+      "notes": "Tablero de 9 unidades; Pyke es extensión orientativa. Apertura Rock de TFT Flow. Requisitos de desbloqueo: comprobar en el juego.",
+      "top4": null
+    },
+    {
+      "name": "Thresh Sinfonía",
+      "style": "Fast 8 · AD / tanque",
+      "tier": "S",
+      "carry": "Jhin",
+      "tank": "Thresh",
+      "items": [
+        "Filo de la muerte",
+        "Filo infinito",
+        "Último suspiro"
+      ],
+      "tankItems": [
+        "Corona guardiana",
+        "Armadura pétrea",
+        "Apariencia espiritual"
+      ],
+      "opener": [
+        "Kayn",
+        "Katarina",
+        "Nasus",
+        "K’Sante"
+      ],
+      "board": [
+        "Thresh",
+        "Jhin",
+        "Smeech",
+        "Vladimir",
+        "Galio",
+        "K’Sante",
+        "Lucian",
+        "Mel",
+        "Nasus"
+      ],
+      "carousel": [
+        "Espada",
+        "Guantes",
+        "Arco",
+        "Cota",
+        "Capa"
+      ],
+      "plan": [
+        "2-1 · nivel 4",
+        "2-5 · nivel 5",
+        "3-2 · nivel 6",
+        "4-1 · nivel 7",
+        "4-2 / 4-5 · nivel 8; buscar carry y tanque 2★",
+        "Nivel 9 solo con mesa estable y economía"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429003",
+      "rows": [
+        [
+          null,
+          "Nasus",
+          "Thresh",
+          "K’Sante",
+          "Galio",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "Smeech",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "Vladimir",
+          null,
+          null,
+          null
+        ],
+        [
+          "Jhin",
+          null,
+          "Lucian",
+          null,
+          null,
+          "Mel",
+          null
+        ]
+      ],
+      "notes": "La guía TFT Flow recomienda usar Sinfonía pronto para avanzar el desbloqueo de Thresh. Tablero de 9 unidades; Smeech como extensión orientativa. Priorizar un tanque estable.",
+      "top4": null
+    },
+    {
+      "name": "Jinx Jazz",
+      "style": "Fast 8 · AD",
+      "tier": "A",
+      "carry": "Jinx",
+      "tank": "Shyvana",
+      "items": [
+        "Guinsoo",
+        "Filo infinito",
+        "Último suspiro"
+      ],
+      "tankItems": [
+        "Armadura pétrea",
+        "Apariencia espiritual",
+        "Warmog"
+      ],
+      "opener": [
+        "Tanque barato 2★",
+        "Annie",
+        "Lucian si aparece",
+        "Portador AD"
+      ],
+      "board": [
+        "Jinx",
+        "Shyvana",
+        "Smeech",
+        "Mel",
+        "Annie",
+        "Braum",
+        "Galio",
+        "Lucian",
+        "Yuumi"
+      ],
+      "carousel": [
+        "Arco",
+        "Vara",
+        "Espada",
+        "Guantes"
+      ],
+      "plan": [
+        "2-1 · nivel 4",
+        "2-5 · nivel 5",
+        "3-2 · nivel 6",
+        "4-1 · nivel 7",
+        "4-2 / 4-5 · nivel 8; buscar carry y tanque 2★",
+        "Nivel 9 solo con mesa estable y economía"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429018",
+      "rows": [
+        [
+          null,
+          "Braum",
+          "Shyvana",
+          "Galio",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "Smeech",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Jinx",
+          null,
+          "Lucian",
+          "Annie",
+          "Mel",
+          null,
+          "Yuumi"
+        ]
+      ],
+      "notes": "Apertura flexible orientativa, no verificada como tablero de sinergias. Smeech como extensión del nivel 9. Verificar desbloqueos dentro de TFT.",
+      "top4": null
+    },
+    {
+      "name": "Neeko K/DA",
+      "style": "Reroll · AP",
+      "tier": "B",
+      "carry": "Neeko",
+      "tank": "Gragas",
+      "items": [
+        "Guantelete enjoyado",
+        "Shojin",
+        "Mangual del guerrero"
+      ],
+      "tankItems": [
+        "Corona guardiana",
+        "Armadura pétrea",
+        "Warmog"
+      ],
+      "opener": [
+        "Lillia",
+        "Neeko",
+        "Gragas",
+        "Unidad flexible"
+      ],
+      "board": [
+        "Neeko",
+        "Gragas",
+        "Lillia",
+        "Evelynn",
+        "Ahri",
+        "Kai’Sa",
+        "Leona",
+        "Akali"
+      ],
+      "carousel": [
+        "Vara",
+        "Lágrima",
+        "Guantes",
+        "Espada"
+      ],
+      "plan": [
+        "Etapa 2 · conservar economía y comprar copias",
+        "Nivel 5 · slow roll Neeko y Lillia 3★",
+        "Nivel 6 · buscar Gragas si abundan copias",
+        "Subir niveles tras estabilizar"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429014",
+      "rows": [
+        [
+          null,
+          "Lillia",
+          "Gragas",
+          "Leona",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "Evelynn",
+          "Akali",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Neeko",
+          null,
+          "Ahri",
+          null,
+          null,
+          "Kai’Sa",
+          null
+        ]
+      ],
+      "notes": "Alternativa de reroll del PBE, no una de las mejores composiciones live confirmadas. No forzar sin copias y sin objetos adecuados.",
+      "top4": null
+    }
+  ]
+}
