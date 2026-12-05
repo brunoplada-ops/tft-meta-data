@@ -1,0 +1,3018 @@
+{
+  "patch": "19.1",
+  "updated": "2026-12-02",
+  "note": "Base inicial de la versión 1.1, publicada para probar la sincronización. Datos preliminares del PBE y del lanzamiento; no son estadísticas live verificadas. Posicionamientos orientativos.",
+  "comps": [
+    {
+      "name": "Ahri Coreografía",
+      "style": "Fast 8 · AP",
+      "tier": "S",
+      "carry": "Ahri",
+      "tank": "Garen / Leona",
+      "items": [
+        "Guantelete enjoyado",
+        "Shojin",
+        "Mangual del guerrero"
+      ],
+      "tankItems": [
+        "Armadura pétrea",
+        "Warmog",
+        "Sterak (Garen)"
+      ],
+      "opener": [
+        "Lillia",
+        "Neeko",
+        "Gragas",
+        "Ekko"
+      ],
+      "board": [
+        "Ahri",
+        "Garen",
+        "Leona",
+        "Mel",
+        "Galio",
+        "K’Sante",
+        "Swain",
+        "Viego",
+        "Smeech"
+      ],
+      "carousel": [
+        "Vara",
+        "Lágrima",
+        "Guantes",
+        "Espada"
+      ],
+      "plan": [
+        "2-1 · nivel 4",
+        "2-5 · nivel 5",
+        "3-2 · nivel 6",
+        "4-1 · nivel 7",
+        "4-2 / 4-5 · nivel 8; buscar carry y tanque 2★",
+        "Nivel 9 solo con mesa estable y economía"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429015",
+      "rows": [
+        [
+          null,
+          "K’Sante",
+          "Garen",
+          "Leona",
+          "Galio",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "Swain",
+          null,
+          "Viego",
+          "Smeech",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Ahri",
+          null,
+          null,
+          null,
+          "Mel",
+          null,
+          null
+        ]
+      ],
+      "notes": "Apertura de TFT Flow. Tablero de referencia de 9 unidades (Smeech como extensión); ubicar Coreografía de daño detrás y tanques delante. Requisitos de desbloqueo: verificar en el juego.",
+      "top4": null
+    },
+    {
+      "name": "Vayne Rock",
+      "style": "Fast 8 · AD",
+      "tier": "S",
+      "carry": "Vayne",
+      "tank": "Yorick",
+      "items": [
+        "Guinsoo",
+        "Furia del Kraken",
+        "Último suspiro"
+      ],
+      "tankItems": [
+        "Armadura pétrea",
+        "Apariencia espiritual",
+        "Capa de fuego solar"
+      ],
+      "opener": [
+        "Gnar",
+        "Camille",
+        "Olaf",
+        "Varus"
+      ],
+      "board": [
+        "Vayne",
+        "Yorick",
+        "Locke",
+        "Pyke",
+        "Camille",
+        "Gnar",
+        "Olaf",
+        "Swain",
+        "Varus"
+      ],
+      "carousel": [
+        "Arco",
+        "Vara",
+        "Guantes",
+        "Espada"
+      ],
+      "plan": [
+        "2-1 · nivel 4",
+        "2-5 · nivel 5",
+        "3-2 · nivel 6",
+        "4-1 · nivel 7",
+        "4-2 / 4-5 · nivel 8; buscar carry y tanque 2★",
+        "Nivel 9 solo con mesa estable y economía"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429006",
+      "rows": [
+        [
+          null,
+          "Gnar",
+          "Yorick",
+          "Swain",
+          "Olaf",
+          null,
+          null
+        ],
+        [
+          null,
+          "Camille",
+          null,
+          "Locke",
+          null,
+          "Pyke",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "Varus",
+          null,
+          null,
+          null,
+          null,
+          "Vayne"
+        ]
+      ],
+      "notes": "Tablero de 9 unidades; Pyke es extensión orientativa. Apertura Rock de TFT Flow. Requisitos de desbloqueo: comprobar en el juego.",
+      "top4": null
+    },
+    {
+      "name": "Thresh Sinfonía",
+      "style": "Fast 8 · AD / tanque",
+      "tier": "S",
+      "carry": "Jhin",
+      "tank": "Thresh",
+      "items": [
+        "Filo de la muerte",
+        "Filo infinito",
+        "Último suspiro"
+      ],
+      "tankItems": [
+        "Corona guardiana",
+        "Armadura pétrea",
+        "Apariencia espiritual"
+      ],
+      "opener": [
+        "Kayn",
+        "Katarina",
+        "Nasus",
+        "K’Sante"
+      ],
+      "board": [
+        "Thresh",
+        "Jhin",
+        "Smeech",
+        "Vladimir",
+        "Galio",
+        "K’Sante",
+        "Lucian",
+        "Mel",
+        "Nasus"
+      ],
+      "carousel": [
+        "Espada",
+        "Guantes",
+        "Arco",
+        "Cota",
+        "Capa"
+      ],
+      "plan": [
+        "2-1 · nivel 4",
+        "2-5 · nivel 5",
+        "3-2 · nivel 6",
+        "4-1 · nivel 7",
+        "4-2 / 4-5 · nivel 8; buscar carry y tanque 2★",
+        "Nivel 9 solo con mesa estable y economía"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429003",
+      "rows": [
+        [
+          null,
+          "Nasus",
+          "Thresh",
+          "K’Sante",
+          "Galio",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "Smeech",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "Vladimir",
+          null,
+          null,
+          null
+        ],
+        [
+          "Jhin",
+          null,
+          "Lucian",
+          null,
+          null,
+          "Mel",
+          null
+        ]
+      ],
+      "notes": "La guía TFT Flow recomienda usar Sinfonía pronto para avanzar el desbloqueo de Thresh. Tablero de 9 unidades; Smeech como extensión orientativa. Priorizar un tanque estable.",
+      "top4": null
+    },
+    {
+      "name": "Jinx Jazz",
+      "style": "Fast 8 · AD",
+      "tier": "A",
+      "carry": "Jinx",
+      "tank": "Shyvana",
+      "items": [
+        "Guinsoo",
+        "Filo infinito",
+        "Último suspiro"
+      ],
+      "tankItems": [
+        "Armadura pétrea",
+        "Apariencia espiritual",
+        "Warmog"
+      ],
+      "opener": [
+        "Tanque barato 2★",
+        "Annie",
+        "Lucian si aparece",
+        "Portador AD"
+      ],
+      "board": [
+        "Jinx",
+        "Shyvana",
+        "Smeech",
+        "Mel",
+        "Annie",
+        "Braum",
+        "Galio",
+        "Lucian",
+        "Yuumi"
+      ],
+      "carousel": [
+        "Arco",
+        "Vara",
+        "Espada",
+        "Guantes"
+      ],
+      "plan": [
+        "2-1 · nivel 4",
+        "2-5 · nivel 5",
+        "3-2 · nivel 6",
+        "4-1 · nivel 7",
+        "4-2 / 4-5 · nivel 8; buscar carry y tanque 2★",
+        "Nivel 9 solo con mesa estable y economía"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429018",
+      "rows": [
+        [
+          null,
+          "Braum",
+          "Shyvana",
+          "Galio",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "Smeech",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Jinx",
+          null,
+          "Lucian",
+          "Annie",
+          "Mel",
+          null,
+          "Yuumi"
+        ]
+      ],
+      "notes": "Apertura flexible orientativa, no verificada como tablero de sinergias. Smeech como extensión del nivel 9. Verificar desbloqueos dentro de TFT.",
+      "top4": null
+    },
+    {
+      "name": "Neeko K/DA",
+      "style": "Reroll · AP",
+      "tier": "B",
+      "carry": "Neeko",
+      "tank": "Gragas",
+      "items": [
+        "Guantelete enjoyado",
+        "Shojin",
+        "Mangual del guerrero"
+      ],
+      "tankItems": [
+        "Corona guardiana",
+        "Armadura pétrea",
+        "Warmog"
+      ],
+      "opener": [
+        "Lillia",
+        "Neeko",
+        "Gragas",
+        "Unidad flexible"
+      ],
+      "board": [
+        "Neeko",
+        "Gragas",
+        "Lillia",
+        "Evelynn",
+        "Ahri",
+        "Kai’Sa",
+        "Leona",
+        "Akali"
+      ],
+      "carousel": [
+        "Vara",
+        "Lágrima",
+        "Guantes",
+        "Espada"
+      ],
+      "plan": [
+        "Etapa 2 · conservar economía y comprar copias",
+        "Nivel 5 · slow roll Neeko y Lillia 3★",
+        "Nivel 6 · buscar Gragas si abundan copias",
+        "Subir niveles tras estabilizar"
+      ],
+      "source": "https://tftanalytics.com/es/comps/bridge-429014",
+      "rows": [
+        [
+          null,
+          "Lillia",
+          "Gragas",
+          "Leona",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "Evelynn",
+          "Akali",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Neeko",
+          null,
+          "Ahri",
+          null,
+          null,
+          "Kai’Sa",
+          null
+        ]
+      ],
+      "notes": "Alternativa de reroll del PBE, no una de las mejores composiciones live confirmadas. No forzar sin copias y sin objetos adecuados.",
+      "top4": null
+    }
+  ],
+  "editorial40": {
+    "patch": "19.1b",
+    "updated": "2026-12-05",
+    "source": "https://mobalytics.gg/tft/guides/best-tft-comps",
+    "note": "Selección editorial S; no ranking estadístico. Mesas publicadas en 4/6/final; puentes propuestos y posiciones orientativas identificados.",
+    "comps": [
+      {
+        "name": "Vayne Tirotruco",
+        "style": "Fast 8 · AD",
+        "tier": "S",
+        "carry": "Vayne",
+        "tank": "Rell",
+        "board": [
+          "Smeech",
+          "Rell",
+          "Vladimir",
+          "Vayne",
+          "Pyke",
+          "Yone",
+          "Galio",
+          "Swain",
+          "Samira"
+        ],
+        "opener": [
+          "Gnar",
+          "Annie",
+          "Karthus",
+          "Olaf"
+        ],
+        "items": [
+          "Filo infinito",
+          "Último suspiro",
+          "Guinsoo"
+        ],
+        "tankItems": [
+          "Corazón inquebrantable",
+          "Armadura pétrea",
+          "Warmog"
+        ],
+        "carousel": [
+          "Arco",
+          "Guantes",
+          "Espada",
+          "Cinturón",
+          "Lágrima"
+        ],
+        "plan": [
+          "2-1 · nivel 4",
+          "2-5 · nivel 5",
+          "3-2 · nivel 6",
+          "4-1 · nivel 7",
+          "4-2 · nivel 8",
+          "Nivel 9 si hay economía y mesa estable"
+        ],
+        "notes": "Pyke: terminar combate con 85 de oro desde nivel 7. Vladimir: una sola unidad en las dos filas delanteras desde nivel 8. Smeech es extensión de nivel 9.",
+        "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ",
+        "patch": "19.1b",
+        "updated": "2026-12-05",
+        "editorial40": true,
+        "stages": {
+          "4": {
+            "board": [
+              "Gnar",
+              "Annie",
+              "Karthus",
+              "Olaf"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Gnar",
+                "Olaf",
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Annie",
+                "Karthus",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Gnar",
+            "tank": "Olaf",
+            "label": "Apertura publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+          },
+          "6": {
+            "board": [
+              "Gnar",
+              "Swain",
+              "Viego",
+              "Camille",
+              "Samira",
+              "Olaf"
+            ],
+            "rows": [
+              [
+                null,
+                "Gnar",
+                "Swain",
+                "Viego",
+                "Camille",
+                "Olaf",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                "Samira",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Samira",
+            "tank": "Swain",
+            "label": "Mesa intermedia publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+          },
+          "9": {
+            "board": [
+              "Smeech",
+              "Rell",
+              "Vladimir",
+              "Vayne",
+              "Pyke",
+              "Yone",
+              "Galio",
+              "Swain",
+              "Samira"
+            ],
+            "rows": [
+              [
+                "Smeech",
+                "Rell",
+                "Pyke",
+                "Yone",
+                "Galio",
+                "Swain",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Vladimir",
+                "Vayne",
+                "Samira",
+                null,
+                null
+              ]
+            ],
+            "carry": "Vayne",
+            "tank": "Rell",
+            "label": "Mesa final publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+          },
+          "5": {
+            "board": [
+              "Gnar",
+              "Annie",
+              "Karthus",
+              "Olaf",
+              "Camille"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Gnar",
+                "Olaf",
+                "Camille",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Annie",
+                "Karthus",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Gnar",
+            "tank": "Olaf",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          },
+          "7": {
+            "board": [
+              "Gnar",
+              "Swain",
+              "Viego",
+              "Camille",
+              "Samira",
+              "Olaf",
+              "Vayne"
+            ],
+            "rows": [
+              [
+                null,
+                "Gnar",
+                "Swain",
+                "Viego",
+                "Camille",
+                "Olaf",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Samira",
+                "Vayne",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Vayne",
+            "tank": "Swain",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          },
+          "8": {
+            "board": [
+              "Rell",
+              "Vladimir",
+              "Vayne",
+              "Pyke",
+              "Yone",
+              "Galio",
+              "Swain",
+              "Samira"
+            ],
+            "rows": [
+              [
+                null,
+                "Rell",
+                "Pyke",
+                "Yone",
+                "Galio",
+                "Swain",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Vladimir",
+                "Vayne",
+                "Samira",
+                null,
+                null
+              ]
+            ],
+            "carry": "Vayne",
+            "tank": "Rell",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          }
+        },
+        "strategy": {
+          "patch": "19.1b",
+          "board": [
+            "Smeech",
+            "Rell",
+            "Vladimir",
+            "Vayne",
+            "Pyke",
+            "Yone",
+            "Galio",
+            "Swain",
+            "Samira"
+          ],
+          "carry": "Vayne",
+          "tank": "Rell",
+          "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ",
+          "summary": "Fast 8 · AD",
+          "when": "Apertura AD mejorada y buena economía.",
+          "early": "Gnar puede llevar objetos AD al principio; Samira es otro puente.",
+          "economy": "Nivel 8 para estabilizar; Vayne desde nivel 7 con cinco estrellas de unidades Rock/Tirotruco distintas.",
+          "tips": "Pyke: terminar combate con 85 de oro desde nivel 7. Vladimir: una sola unidad en las dos filas delanteras desde nivel 8. Smeech es extensión de nivel 9."
+        },
+        "itemPlan": {
+          "patch": "19.1b",
+          "board": [
+            "Smeech",
+            "Rell",
+            "Vladimir",
+            "Vayne",
+            "Pyke",
+            "Yone",
+            "Galio",
+            "Swain",
+            "Samira"
+          ],
+          "carry": "Vayne",
+          "tank": "Rell",
+          "units": [
+            {
+              "name": "Vladimir",
+              "items": [
+                "Báculo del vacío",
+                "Mejora azul",
+                "Morellonomicón"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            },
+            {
+              "name": "Smeech",
+              "items": [
+                "Resolución titánica",
+                "Sterak",
+                "Sanguinaria"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            }
+          ]
+        },
+        "competitive": {
+          "patch": "19.1b",
+          "augments": [
+            {
+              "name": "Backup Bows",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            },
+            {
+              "name": "Focused Fire",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            },
+            {
+              "name": "Late Game Specialist",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            },
+            {
+              "name": "Slammin’",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            },
+            {
+              "name": "Duo Queue",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            },
+            {
+              "name": "Birthday Reunion",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            },
+            {
+              "name": "Level Up!",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            },
+            {
+              "name": "Upward Mobility",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/ricochet-riffs-3Mtcto6nj2MEWAxdGwYEViOzxYZ"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Jhin Sinfonía",
+        "style": "Fast 8 · AD",
+        "tier": "S",
+        "carry": "Jhin",
+        "tank": "Thresh",
+        "board": [
+          "Vladimir",
+          "Jhin",
+          "Thresh",
+          "Smeech",
+          "Mel",
+          "Galio",
+          "K’Sante",
+          "Lucian",
+          "Nasus"
+        ],
+        "opener": [
+          "Samira",
+          "Jax",
+          "Nasus",
+          "Qiyana"
+        ],
+        "items": [
+          "Filo infinito",
+          "Filo de la muerte",
+          "Último suspiro"
+        ],
+        "tankItems": [
+          "Armadura pétrea",
+          "Corona guardiana",
+          "Warmog"
+        ],
+        "carousel": [
+          "Espada",
+          "Cinturón",
+          "Guantes",
+          "Lágrima",
+          "Cota"
+        ],
+        "plan": [
+          "2-1 · nivel 4",
+          "2-5 · nivel 5",
+          "3-2 · nivel 6",
+          "4-1 · nivel 7",
+          "4-2 · nivel 8",
+          "Nivel 9 si hay economía y mesa estable"
+        ],
+        "notes": "Avanzá el desbloqueo de Thresh durante la etapa 3. Smeech es una extensión de nivel 9.",
+        "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ",
+        "patch": "19.1b",
+        "updated": "2026-12-05",
+        "editorial40": true,
+        "stages": {
+          "4": {
+            "board": [
+              "Samira",
+              "Jax",
+              "Nasus",
+              "Qiyana"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Jax",
+                "Nasus",
+                "Qiyana",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                "Samira",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Samira",
+            "tank": "Nasus",
+            "label": "Apertura publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ"
+          },
+          "6": {
+            "board": [
+              "Illaoi",
+              "Samira",
+              "Draven",
+              "Jax",
+              "Nasus",
+              "Qiyana"
+            ],
+            "rows": [
+              [
+                null,
+                "Illaoi",
+                "Jax",
+                "Nasus",
+                "Qiyana",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Samira",
+                "Draven",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Samira",
+            "tank": "Nasus",
+            "label": "Mesa intermedia publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ"
+          },
+          "9": {
+            "board": [
+              "Vladimir",
+              "Jhin",
+              "Thresh",
+              "Smeech",
+              "Mel",
+              "Galio",
+              "K’Sante",
+              "Lucian",
+              "Nasus"
+            ],
+            "rows": [
+              [
+                null,
+                "Thresh",
+                "Smeech",
+                "Galio",
+                "K’Sante",
+                "Nasus",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Vladimir",
+                "Jhin",
+                "Mel",
+                "Lucian",
+                null,
+                null
+              ]
+            ],
+            "carry": "Jhin",
+            "tank": "Thresh",
+            "label": "Mesa final publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ"
+          },
+          "5": {
+            "board": [
+              "Samira",
+              "Jax",
+              "Nasus",
+              "Qiyana",
+              "Draven"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Jax",
+                "Nasus",
+                "Qiyana",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Samira",
+                "Draven",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Samira",
+            "tank": "Nasus",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          },
+          "8": {
+            "board": [
+              "Vladimir",
+              "Jhin",
+              "Thresh",
+              "Mel",
+              "Galio",
+              "K’Sante",
+              "Lucian",
+              "Nasus"
+            ],
+            "rows": [
+              [
+                null,
+                "Thresh",
+                "Galio",
+                "K’Sante",
+                "Nasus",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Vladimir",
+                "Jhin",
+                "Mel",
+                "Lucian",
+                null,
+                null
+              ]
+            ],
+            "carry": "Jhin",
+            "tank": "Thresh",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          },
+          "7": {
+            "board": [
+              "Illaoi",
+              "Samira",
+              "Draven",
+              "Jax",
+              "Nasus",
+              "Qiyana",
+              "Galio"
+            ],
+            "rows": [
+              [
+                null,
+                "Illaoi",
+                "Jax",
+                "Nasus",
+                "Galio",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Qiyana",
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Samira",
+                null,
+                "Draven",
+                null,
+                null
+              ]
+            ],
+            "carry": "Samira",
+            "tank": "Nasus",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ",
+            "note": "Galio como frente adicional si aparece."
+          }
+        },
+        "strategy": {
+          "patch": "19.1b",
+          "board": [
+            "Vladimir",
+            "Jhin",
+            "Thresh",
+            "Smeech",
+            "Mel",
+            "Galio",
+            "K’Sante",
+            "Lucian",
+            "Nasus"
+          ],
+          "carry": "Jhin",
+          "tank": "Thresh",
+          "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ",
+          "summary": "Fast 8 · AD",
+          "when": "Apertura Sinfonía con componentes AD.",
+          "early": "Samira puede llevar los objetos de Jhin.",
+          "economy": "Fast 8, buscar Jhin y Thresh mejorados.",
+          "tips": "Avanzá el desbloqueo de Thresh durante la etapa 3. Smeech es una extensión de nivel 9."
+        },
+        "itemPlan": {
+          "patch": "19.1b",
+          "board": [
+            "Vladimir",
+            "Jhin",
+            "Thresh",
+            "Smeech",
+            "Mel",
+            "Galio",
+            "K’Sante",
+            "Lucian",
+            "Nasus"
+          ],
+          "carry": "Jhin",
+          "tank": "Thresh",
+          "units": [
+            {
+              "name": "Vladimir",
+              "items": [
+                "Mejora azul",
+                "Báculo del vacío",
+                "Morellonomicón"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ"
+            },
+            {
+              "name": "Smeech",
+              "items": [
+                "Guantes de ladrón"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/classical-3M8wzd1wz8ZwGZpvIgdARAg6FTZ"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Ahri y Alune Coreografía",
+        "style": "Fast 8 · AP",
+        "tier": "S",
+        "carry": "Ahri",
+        "tank": "Garen",
+        "board": [
+          "Ahri",
+          "Alune",
+          "Garen",
+          "Yone",
+          "Leona",
+          "K’Sante",
+          "Malzahar",
+          "Viego"
+        ],
+        "opener": [
+          "Neeko",
+          "Ekko",
+          "Gragas",
+          "Lux"
+        ],
+        "items": [
+          "Guantelete enjoyado",
+          "Rabadon",
+          "Shojin"
+        ],
+        "tankItems": [
+          "Sterak",
+          "Sterak",
+          "Armadura pétrea"
+        ],
+        "carousel": [
+          "Vara",
+          "Espada",
+          "Guantes",
+          "Cinturón",
+          "Lágrima"
+        ],
+        "plan": [
+          "2-1 · nivel 4",
+          "2-5 · nivel 5",
+          "3-2 · nivel 6",
+          "4-1 · nivel 7",
+          "4-2 · nivel 8",
+          "Nivel 9 si hay economía y mesa estable"
+        ],
+        "notes": "Ahri es el daño principal; Alune aprovecha los objetos mágicos restantes.",
+        "source": "https://mobalytics.gg/tft/comps-guide/fox-in-the-spotlight-3MwDFE2Jq6Znds0ofnUjv5Bg0QG",
+        "patch": "19.1b",
+        "updated": "2026-12-05",
+        "editorial40": true,
+        "stages": {
+          "4": {
+            "board": [
+              "Neeko",
+              "Ekko",
+              "Gragas",
+              "Lux"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Ekko",
+                "Gragas",
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Neeko",
+                "Lux",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Lux",
+            "tank": "Gragas",
+            "label": "Apertura publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/fox-in-the-spotlight-3MwDFE2Jq6Znds0ofnUjv5Bg0QG"
+          },
+          "6": {
+            "board": [
+              "Malzahar",
+              "Ekko",
+              "K’Sante",
+              "Gragas",
+              "Lux",
+              "Neeko"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Ekko",
+                "K’Sante",
+                "Gragas",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Malzahar",
+                "Lux",
+                "Neeko",
+                null,
+                null
+              ]
+            ],
+            "carry": "Malzahar",
+            "tank": "Gragas",
+            "label": "Mesa intermedia publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/fox-in-the-spotlight-3MwDFE2Jq6Znds0ofnUjv5Bg0QG"
+          },
+          "8": {
+            "board": [
+              "Ahri",
+              "Alune",
+              "Garen",
+              "Yone",
+              "Leona",
+              "K’Sante",
+              "Malzahar",
+              "Viego"
+            ],
+            "rows": [
+              [
+                null,
+                "Garen",
+                "Yone",
+                "Leona",
+                "K’Sante",
+                "Viego",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Ahri",
+                "Alune",
+                "Malzahar",
+                null,
+                null
+              ]
+            ],
+            "carry": "Ahri",
+            "tank": "Garen",
+            "label": "Mesa final publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/fox-in-the-spotlight-3MwDFE2Jq6Znds0ofnUjv5Bg0QG"
+          },
+          "5": {
+            "board": [
+              "Neeko",
+              "Ekko",
+              "Gragas",
+              "Lux",
+              "Malzahar"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Ekko",
+                "Gragas",
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Neeko",
+                "Lux",
+                "Malzahar",
+                null,
+                null
+              ]
+            ],
+            "carry": "Lux",
+            "tank": "Gragas",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/fox-in-the-spotlight-3MwDFE2Jq6Znds0ofnUjv5Bg0QG",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          },
+          "7": {
+            "board": [
+              "Malzahar",
+              "Ekko",
+              "K’Sante",
+              "Gragas",
+              "Lux",
+              "Neeko",
+              "Alune"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Ekko",
+                "K’Sante",
+                "Gragas",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Malzahar",
+                "Lux",
+                "Neeko",
+                "Alune",
+                null,
+                null
+              ]
+            ],
+            "carry": "Malzahar",
+            "tank": "Gragas",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/fox-in-the-spotlight-3MwDFE2Jq6Znds0ofnUjv5Bg0QG",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          }
+        },
+        "strategy": {
+          "patch": "19.1b",
+          "board": [
+            "Ahri",
+            "Alune",
+            "Garen",
+            "Yone",
+            "Leona",
+            "K’Sante",
+            "Malzahar",
+            "Viego"
+          ],
+          "carry": "Ahri",
+          "tank": "Garen",
+          "source": "https://mobalytics.gg/tft/comps-guide/fox-in-the-spotlight-3MwDFE2Jq6Znds0ofnUjv5Bg0QG",
+          "summary": "Fast 8 · AP",
+          "when": "Apertura AP fuerte y economía para llegar al 8.",
+          "early": "Usá un portador AP provisional y prepará Prodigio/Heartsteel.",
+          "economy": "Alune: cuatro unidades distintas Heartsteel o Prodigio desde nivel 7. Estabilizá al 8.",
+          "tips": "Ahri es el daño principal; Alune aprovecha los objetos mágicos restantes."
+        },
+        "itemPlan": {
+          "patch": "19.1b",
+          "board": [
+            "Ahri",
+            "Alune",
+            "Garen",
+            "Yone",
+            "Leona",
+            "K’Sante",
+            "Malzahar",
+            "Viego"
+          ],
+          "carry": "Ahri",
+          "tank": "Garen",
+          "units": [
+            {
+              "name": "Alune",
+              "items": [
+                "Morellonomicón",
+                "Guantelete enjoyado",
+                "Shojin"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/fox-in-the-spotlight-3MwDFE2Jq6Znds0ofnUjv5Bg0QG"
+            },
+            {
+              "name": "Yone",
+              "items": [
+                "Guantes de ladrón"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/fox-in-the-spotlight-3MwDFE2Jq6Znds0ofnUjv5Bg0QG"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Neeko K/DA y Seraphine",
+        "style": "Reroll · AP",
+        "tier": "S",
+        "carry": "Neeko",
+        "tank": "Gragas",
+        "board": [
+          "Akali",
+          "Gragas",
+          "Seraphine",
+          "Neeko",
+          "Leona",
+          "Ekko",
+          "Evelynn",
+          "Lillia"
+        ],
+        "opener": [
+          "Neeko",
+          "Annie",
+          "Gragas",
+          "Seraphine"
+        ],
+        "items": [
+          "Shojin",
+          "Guantelete enjoyado",
+          "Mangual del guerrero"
+        ],
+        "tankItems": [
+          "Corazón inquebrantable",
+          "Warmog",
+          "Armadura pétrea"
+        ],
+        "carousel": [
+          "Lágrima",
+          "Vara",
+          "Cinturón",
+          "Guantes"
+        ],
+        "plan": [
+          "Etapa 2 · sin XP",
+          "3-2 · nivel 5, slow roll",
+          "Nivel 6 tras núcleo 3★"
+        ],
+        "notes": "El emblema K/DA en Seraphine potencia la variante; no lo des por disponible.",
+        "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX",
+        "patch": "19.1b",
+        "updated": "2026-12-05",
+        "editorial40": true,
+        "stages": {
+          "6": {
+            "board": [
+              "Neeko",
+              "Gragas",
+              "Ekko",
+              "Ezreal",
+              "Seraphine",
+              "Lillia"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Gragas",
+                "Ekko",
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Neeko",
+                "Ezreal",
+                "Seraphine",
+                "Lillia",
+                null,
+                null
+              ]
+            ],
+            "carry": "Neeko",
+            "tank": "Gragas",
+            "label": "Mesa intermedia publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX"
+          },
+          "8": {
+            "board": [
+              "Akali",
+              "Gragas",
+              "Seraphine",
+              "Neeko",
+              "Leona",
+              "Ekko",
+              "Evelynn",
+              "Lillia"
+            ],
+            "rows": [
+              [
+                null,
+                "Akali",
+                "Gragas",
+                "Leona",
+                "Ekko",
+                "Evelynn",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Seraphine",
+                "Neeko",
+                "Lillia",
+                null,
+                null
+              ]
+            ],
+            "carry": "Neeko",
+            "tank": "Gragas",
+            "label": "Mesa final publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX"
+          },
+          "4": {
+            "board": [
+              "Neeko",
+              "Annie",
+              "Gragas",
+              "Seraphine"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                null,
+                "Gragas",
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Neeko",
+                "Annie",
+                "Seraphine",
+                null,
+                null
+              ]
+            ],
+            "carry": "Neeko",
+            "tank": "Gragas",
+            "label": "Apertura publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX"
+          },
+          "5": {
+            "board": [
+              "Neeko",
+              "Annie",
+              "Gragas",
+              "Seraphine",
+              "Lillia"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                null,
+                "Gragas",
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Neeko",
+                "Annie",
+                "Seraphine",
+                "Lillia",
+                null,
+                null
+              ]
+            ],
+            "carry": "Neeko",
+            "tank": "Gragas",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          },
+          "7": {
+            "board": [
+              "Neeko",
+              "Gragas",
+              "Ekko",
+              "Ezreal",
+              "Seraphine",
+              "Lillia",
+              "Leona"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Gragas",
+                "Ekko",
+                "Leona",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Neeko",
+                "Ezreal",
+                "Seraphine",
+                "Lillia",
+                null,
+                null
+              ]
+            ],
+            "carry": "Neeko",
+            "tank": "Gragas",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          }
+        },
+        "strategy": {
+          "patch": "19.1b",
+          "board": [
+            "Akali",
+            "Gragas",
+            "Seraphine",
+            "Neeko",
+            "Leona",
+            "Ekko",
+            "Evelynn",
+            "Lillia"
+          ],
+          "carry": "Neeko",
+          "tank": "Gragas",
+          "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX",
+          "summary": "Reroll · AP",
+          "when": "Copias tempranas de Neeko/Lillia, AP y reroll.",
+          "early": "Cuatro rerolls antes del carrusel de etapa 2 para desbloquear Seraphine.",
+          "economy": "Slow roll al 5 para Neeko y Lillia 3★. Después, subir al 6.",
+          "tips": "El emblema K/DA en Seraphine potencia la variante; no lo des por disponible."
+        },
+        "itemPlan": {
+          "patch": "19.1b",
+          "board": [
+            "Akali",
+            "Gragas",
+            "Seraphine",
+            "Neeko",
+            "Leona",
+            "Ekko",
+            "Evelynn",
+            "Lillia"
+          ],
+          "carry": "Neeko",
+          "tank": "Gragas",
+          "units": [
+            {
+              "name": "Akali",
+              "items": [
+                "Mejora roja",
+                "Filo de la noche",
+                "Mano de la justicia"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX"
+            },
+            {
+              "name": "Seraphine",
+              "items": [
+                "Emblema K/DA",
+                "Báculo del vacío",
+                "Shojin"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX"
+            }
+          ]
+        },
+        "competitive": {
+          "patch": "19.1b",
+          "augments": [
+            {
+              "name": "Ascension",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX"
+            },
+            {
+              "name": "Missed Connections",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX"
+            },
+            {
+              "name": "Pandora’s Items",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX"
+            },
+            {
+              "name": "Worth the Wait",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/k-da-3M95xmCFeWuHZ2lPVRLkMsP3mRX"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Zeri y Vladimir",
+        "style": "Fast 9 · AD",
+        "tier": "S",
+        "carry": "Zeri",
+        "tank": "Rell",
+        "board": [
+          "Smeech",
+          "Rell",
+          "Vladimir",
+          "Zeri",
+          "Bard",
+          "Galio",
+          "K’Sante",
+          "Swain",
+          "Nasus"
+        ],
+        "opener": [
+          "Lucian",
+          "Galio",
+          "Ezreal",
+          "Sett"
+        ],
+        "items": [
+          "Shojin",
+          "Filo infinito",
+          "Último suspiro"
+        ],
+        "tankItems": [
+          "Armadura pétrea",
+          "Warmog",
+          "Corona guardiana"
+        ],
+        "carousel": [
+          "Espada",
+          "Cinturón",
+          "Vara",
+          "Lágrima",
+          "Cota"
+        ],
+        "plan": [
+          "2-1 · nivel 4",
+          "2-5 · nivel 5",
+          "3-2 · nivel 6",
+          "4-1 · nivel 7",
+          "4-2 · nivel 8",
+          "5-2 · nivel 9 si estable"
+        ],
+        "notes": "Vladimir desde nivel 8 con una unidad delante; desbloquear Smeech con nueve rasgos activos antes del roll de nivel 9.",
+        "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM",
+        "patch": "19.1b",
+        "updated": "2026-12-05",
+        "editorial40": true,
+        "stages": {
+          "4": {
+            "board": [
+              "Lucian",
+              "Galio",
+              "Ezreal",
+              "Sett"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Galio",
+                "Sett",
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Lucian",
+                "Ezreal",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Ezreal",
+            "tank": "Galio",
+            "label": "Apertura publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM"
+          },
+          "6": {
+            "board": [
+              "Senna",
+              "K’Sante",
+              "Galio",
+              "Ezreal",
+              "Lucian",
+              "Sett"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "K’Sante",
+                "Galio",
+                "Sett",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Senna",
+                "Ezreal",
+                "Lucian",
+                null,
+                null
+              ]
+            ],
+            "carry": "Ezreal",
+            "tank": "Galio",
+            "label": "Mesa intermedia publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM"
+          },
+          "9": {
+            "board": [
+              "Smeech",
+              "Rell",
+              "Vladimir",
+              "Zeri",
+              "Bard",
+              "Galio",
+              "K’Sante",
+              "Swain",
+              "Nasus"
+            ],
+            "rows": [
+              [
+                "Smeech",
+                "Rell",
+                "Galio",
+                "K’Sante",
+                "Swain",
+                "Nasus",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Vladimir",
+                "Zeri",
+                "Bard",
+                null,
+                null
+              ]
+            ],
+            "carry": "Zeri",
+            "tank": "Rell",
+            "label": "Mesa final publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM"
+          },
+          "5": {
+            "board": [
+              "Lucian",
+              "Galio",
+              "Ezreal",
+              "Sett",
+              "K’Sante"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Galio",
+                "Sett",
+                "K’Sante",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Lucian",
+                "Ezreal",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Ezreal",
+            "tank": "Galio",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          },
+          "7": {
+            "board": [
+              "Senna",
+              "K’Sante",
+              "Galio",
+              "Ezreal",
+              "Lucian",
+              "Sett",
+              "Swain"
+            ],
+            "rows": [
+              [
+                null,
+                "K’Sante",
+                "Galio",
+                "Sett",
+                "Swain",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Senna",
+                "Ezreal",
+                "Lucian",
+                null,
+                null
+              ]
+            ],
+            "carry": "Ezreal",
+            "tank": "Galio",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          },
+          "8": {
+            "board": [
+              "Rell",
+              "Vladimir",
+              "Zeri",
+              "Bard",
+              "Galio",
+              "K’Sante",
+              "Swain",
+              "Nasus"
+            ],
+            "rows": [
+              [
+                null,
+                "Rell",
+                "Galio",
+                "K’Sante",
+                "Swain",
+                "Nasus",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Vladimir",
+                "Zeri",
+                "Bard",
+                null,
+                null
+              ]
+            ],
+            "carry": "Zeri",
+            "tank": "Rell",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          }
+        },
+        "strategy": {
+          "patch": "19.1b",
+          "board": [
+            "Smeech",
+            "Rell",
+            "Vladimir",
+            "Zeri",
+            "Bard",
+            "Galio",
+            "K’Sante",
+            "Swain",
+            "Nasus"
+          ],
+          "carry": "Zeri",
+          "tank": "Rell",
+          "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM",
+          "summary": "Fast 9 · AD",
+          "when": "Economía fuerte, racha o encuentros con oro/XP.",
+          "early": "Apertura fuerte con portador provisional; preservar vida.",
+          "economy": "Estabilizar al 8 y buscar coste 5 al 9 (5-2 orientativo).",
+          "tips": "Vladimir desde nivel 8 con una unidad delante; desbloquear Smeech con nueve rasgos activos antes del roll de nivel 9."
+        },
+        "itemPlan": {
+          "patch": "19.1b",
+          "board": [
+            "Smeech",
+            "Rell",
+            "Vladimir",
+            "Zeri",
+            "Bard",
+            "Galio",
+            "K’Sante",
+            "Swain",
+            "Nasus"
+          ],
+          "carry": "Zeri",
+          "tank": "Rell",
+          "units": [
+            {
+              "name": "Smeech",
+              "items": [
+                "Sanguinaria",
+                "Resolución titánica",
+                "Sterak"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM"
+            },
+            {
+              "name": "Vladimir",
+              "items": [
+                "Morellonomicón",
+                "Rabadon",
+                "Mejora azul"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM"
+            }
+          ]
+        },
+        "competitive": {
+          "patch": "19.1b",
+          "augments": [
+            {
+              "name": "Late Game Specialist",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM"
+            },
+            {
+              "name": "Carve a Path",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/blood-and-thunder-3MtQ6ZKxERtGmGp2PPcJaF5DMhM"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Draven Illbeats",
+        "style": "Reroll · AD",
+        "tier": "S",
+        "carry": "Draven",
+        "tank": "Braum",
+        "board": [
+          "Braum",
+          "Draven",
+          "Kai’Sa",
+          "Vayne",
+          "Yuumi",
+          "Swain",
+          "Illaoi",
+          "Olaf"
+        ],
+        "opener": [
+          "Draven",
+          "Illaoi",
+          "Elise",
+          "Gnar"
+        ],
+        "items": [
+          "Filo infinito",
+          "Mangual del guerrero",
+          "Mejora azul"
+        ],
+        "tankItems": [
+          "Armadura pétrea",
+          "Corazón inquebrantable",
+          "Warmog"
+        ],
+        "carousel": [
+          "Espada",
+          "Arco",
+          "Guantes",
+          "Cota",
+          "Lágrima"
+        ],
+        "plan": [
+          "2-1 · nivel 4",
+          "3-2 · nivel 6",
+          "3-7 · nivel 7, slow roll",
+          "Nivel 8 tras núcleo mejorado"
+        ],
+        "notes": "Swain 3★ es alternativa de tanque si Braum está disputado; Vayne requiere su desbloqueo.",
+        "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB",
+        "patch": "19.1b",
+        "updated": "2026-12-05",
+        "editorial40": true,
+        "stages": {
+          "4": {
+            "board": [
+              "Draven",
+              "Illaoi",
+              "Elise",
+              "Gnar"
+            ],
+            "rows": [
+              [
+                null,
+                null,
+                "Illaoi",
+                "Elise",
+                "Gnar",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                "Draven",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Draven",
+            "tank": "Illaoi",
+            "label": "Apertura publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+          },
+          "6": {
+            "board": [
+              "Draven",
+              "Braum",
+              "Ekko",
+              "Kai’Sa",
+              "Swain",
+              "Illaoi"
+            ],
+            "rows": [
+              [
+                null,
+                "Braum",
+                "Ekko",
+                "Swain",
+                "Illaoi",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Draven",
+                "Kai’Sa",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Draven",
+            "tank": "Braum",
+            "label": "Mesa intermedia publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+          },
+          "8": {
+            "board": [
+              "Braum",
+              "Draven",
+              "Kai’Sa",
+              "Vayne",
+              "Yuumi",
+              "Swain",
+              "Illaoi",
+              "Olaf"
+            ],
+            "rows": [
+              [
+                null,
+                "Braum",
+                "Swain",
+                "Illaoi",
+                "Olaf",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Draven",
+                "Kai’Sa",
+                "Vayne",
+                "Yuumi",
+                null,
+                null
+              ]
+            ],
+            "carry": "Draven",
+            "tank": "Braum",
+            "label": "Mesa final publicada · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+          },
+          "5": {
+            "board": [
+              "Draven",
+              "Illaoi",
+              "Elise",
+              "Gnar",
+              "Braum"
+            ],
+            "rows": [
+              [
+                null,
+                "Illaoi",
+                "Elise",
+                "Gnar",
+                "Braum",
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                "Draven",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Draven",
+            "tank": "Illaoi",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          },
+          "7": {
+            "board": [
+              "Draven",
+              "Braum",
+              "Ekko",
+              "Kai’Sa",
+              "Swain",
+              "Illaoi",
+              "Olaf"
+            ],
+            "rows": [
+              [
+                null,
+                "Braum",
+                "Ekko",
+                "Swain",
+                "Illaoi",
+                "Olaf",
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                "Draven",
+                "Kai’Sa",
+                null,
+                null,
+                null
+              ]
+            ],
+            "carry": "Draven",
+            "tank": "Braum",
+            "label": "Puente propuesto · no publicado · posición orientativa",
+            "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB",
+            "note": "Ejemplo de transición; si falta una unidad o su desbloqueo, mantené una pieza mejorada compatible."
+          }
+        },
+        "strategy": {
+          "patch": "19.1b",
+          "board": [
+            "Braum",
+            "Draven",
+            "Kai’Sa",
+            "Vayne",
+            "Yuumi",
+            "Swain",
+            "Illaoi",
+            "Olaf"
+          ],
+          "carry": "Draven",
+          "tank": "Braum",
+          "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB",
+          "summary": "Reroll · AD",
+          "when": "Illbeats temprano y componentes AD; mejor con copias de Draven.",
+          "early": "Apertura Illbeats; priorizar objetos de Draven.",
+          "economy": "Slow roll al 7 para Draven, Braum y Kai’Sa 3★.",
+          "tips": "Swain 3★ es alternativa de tanque si Braum está disputado; Vayne requiere su desbloqueo."
+        },
+        "itemPlan": {
+          "patch": "19.1b",
+          "board": [
+            "Braum",
+            "Draven",
+            "Kai’Sa",
+            "Vayne",
+            "Yuumi",
+            "Swain",
+            "Illaoi",
+            "Olaf"
+          ],
+          "carry": "Draven",
+          "tank": "Braum",
+          "units": [
+            {
+              "name": "Kai’Sa",
+              "items": [
+                "Guinsoo",
+                "Último suspiro",
+                "Mejora roja"
+              ],
+              "role": "Secundario",
+              "reason": "Equipamiento de la guía publicada.",
+              "kind": "publicada",
+              "minLevel": 4,
+              "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+            }
+          ]
+        },
+        "competitive": {
+          "patch": "19.1b",
+          "augments": [
+            {
+              "name": "Building an Army I",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+            },
+            {
+              "name": "Rolling for Days I",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+            },
+            {
+              "name": "Carve a Path",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+            },
+            {
+              "name": "Heroic Grab Bag",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+            },
+            {
+              "name": "Swordsmith",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+            },
+            {
+              "name": "Golden Ticket",
+              "reason": "Selección cualitativa de la guía; consultar el nombre localizado.",
+              "source": "https://mobalytics.gg/tft/comps-guide/illbeats-reroll-3MG8UyKueBTQmipehVH1L2VBftB"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
